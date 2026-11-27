@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MyMedChecker.Com — Official Social Media Jingle Suite (Contest #2805312)</title>
+  <style>
+    :root {
+      --bg: #0b1422;
+      --card: #122036;
+      --border: #223859;
+      --teal: #14d2b8;
+      --blue: #2998ff;
+      --text: #f4f8fd;
+      --muted: #93a9c6;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top right, #152b4a 0%, var(--bg) 65%);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 32px 18px 56px;
+    }
+    .wrap { max-width: 860px; margin: 0 auto; }
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(20, 210, 184, 0.14);
+      border: 1px solid rgba(20, 210, 184, 0.45);
+      color: var(--teal);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: clamp(26px, 4vw, 38px); line-height: 1.18; margin-bottom: 10px; }
+    .sub { color: var(--muted); font-size: 16px; line-height: 1.5; margin-bottom: 28px; }
+    .track-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+      box-shadow: 0 12px 32px rgba(0,0,0,0.28);
+    }
+    .track-card.hero { border-color: var(--teal); }
+    .track-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px; flex-wrap: wrap; }
+    .track-title { font-size: 19px; font-weight: 700; }
+    .pill {
+      font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 8px;
+      background: rgba(41, 152, 255, 0.16); color: #7cc0ff;
+    }
+    .track-desc { color: var(--muted); font-size: 14px; margin-bottom: 14px; }
+    audio { width: 100%; height: 44px; border-radius: 10px; }
+    .loop-row { margin-top: 10px; display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--teal); cursor: pointer; }
+    .lyrics-box {
+      background: rgba(11, 20, 34, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-top: 26px;
+    }
+    .lyrics-box h2 { font-size: 17px; color: var(--teal); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 14px; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid rgba(255,255,255,0.07); }
+    th { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; }
+    .time { font-family: ui-monospace, Consolas, monospace; color: #7cc0ff; white-space: nowrap; width: 130px; }
+    .hook { color: var(--teal); font-weight: 700; }
+    .footer { margin-top: 26px; color: var(--muted); font-size: 13px; text-align: center; line-height: 1.6; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="badge">Contest #2805312 · Instant Studio Audition Player</div>
+    <h1>MyMedChecker.Com — Upbeat Social Media Jingle Suite</h1>
+    <p class="sub">120 BPM Sunny Acoustic-Pop &amp; Sonic Mnemonic · Seamless Loop for TikTok, Instagram Reels, YouTube Pre-Roll &amp; Podcast Bumpers · Full 44.1 kHz / 16-bit Broadcast WAV + 320 kbps MP3 Masters Ready Immediately Upon Award.</p>
+
+    <div class="track-card hero">
+      <div class="track-top">
+        <div class="track-title">01 · Main 12s Social Media Jingle (Vocal + Acoustic-Pop Mix)</div>
+        <span class="pill">12.00s · 120 BPM · Primary Entry</span>
+      </div>
+      <p class="track-desc">Warm double-tracked acoustic guitar strums, felt-piano counter-melody, bouncy pop groove, sidechain-ducked broadcast vocal, and 5-note signature chime ending verbatim on <strong>"MyMedChecker.Com."</strong></p>
+      <audio id="a1" controls preload="auto" src="preview_12s_jingle.wav"></audio>
+      <label class="loop-row"><input type="checkbox" onchange="document.getElementById('a1').loop=this.checked"> Test Seamless TikTok / Reels Loop</label>
+    </div>
+
+    <div class="track-card">
+      <div class="track-top">
+        <div class="track-title">02 · Clean 12s Instrumental Bed (For Custom Voiceover)</div>
+        <span class="pill">12.00s · Seamless Loop Bed</span>
+      </div>
+      <p class="track-desc">Full stereo instrumental mix without vocals — ready for ad voiceovers, tutorials, and social reels.</p>
+      <audio id="a2" controls preload="auto" src="preview_12s_instrumental.wav"></audio>
+      <label class="loop-row"><input type="checkbox" onchange="document.getElementById('a2').loop=this.checked"> Test Seamless Instrumental Loop</label>
+    </div>
+
+    <div class="track-card">
+      <div class="track-top">
+        <div class="track-title">03 · Bonus 6s YouTube Pre-Roll / Podcast Bumper Stinger</div>
+        <span class="pill">06.00s · Tight Bumper Cut</span>
+      </div>
+      <p class="track-desc">Ultra-punchy 6-second bumper hook: <em>"Know every pill you take — MyMedChecker.Com."</em></p>
+      <audio id="a3" controls preload="auto" src="preview_6s_bumper.wav"></audio>
+    </div>
+
+    <div class="lyrics-box">
+      <h2>Time-Stamped Lyric &amp; Musical Cue Sheet (12.00s Main Mix)</h2>
+      <table>
+        <thead>
+          <tr><th>Timestamp</th><th>Chords</th><th>Lyrics / Sonic Cue</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="time">00.00s – 00.22s</td>
+            <td>C maj</td>
+            <td><em>[Crisp acoustic down-strum &amp; felt-piano pickup]</em></td>
+          </tr>
+          <tr>
+            <td class="time">00.22s – 03.91s</td>
+            <td>C maj → G maj</td>
+            <td>"Morning dose, or bedtime check — keep every pill in line!"</td>
+          </tr>
+          <tr>
+            <td class="time">04.13s – 07.88s</td>
+            <td>Am7 → Fmaj7</td>
+            <td>"Scan your cabinet, spot the risks, and get real peace of mind!"</td>
+          </tr>
+          <tr>
+            <td class="time">08.06s – 11.15s</td>
+            <td>Dm7 → G6 → Cadd9</td>
+            <td class="hook">"Safe meds, every day — MyMedChecker.Com."</td>
+          </tr>
+          <tr>
+            <td class="time">09.55s – 12.00s</td>
+            <td>G4–C5–E5–G5–C6</td>
+            <td><em>[5-Note Signature Brand Chime + Clean Loop Tail]</em></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="footer">
+      Prepared exclusively for Keith / MyMedChecker.Com (Tachyra Diagnostics) · Contest #2805312.<br/>
+      Happy to adjust tempo, vocal phrasing, or lyric variations rapidly!
+    </div>
+  </div>
+</body>
+</html>
